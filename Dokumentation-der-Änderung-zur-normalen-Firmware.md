@@ -1,0 +1,21 @@
+# Willkommen in der Repetier-Firmware by WKD wiki!
+
+Hier sollen nun die Änderungen in der Firmware des RF1000 dokumentiert werden.
+
+Das gesamte Projekt ist ein Fork der normalen RF1000-Firmware basierend auf der Stable Version 0.91.48
+
+## Folgende Branches werden verwendet:
+
++ Der Branch MASTER beinhaltet die Änderungen jeweils als Gesamtpaket aller Zwischenschritte sortiert nach Aufgaben.
++ der Branch WKD stellt die Entwicklungszwischenschritte dar.
+
+## Folgende Features wurden aktiviert / geändert / hinzugefügt :
+
++ Anzeige des Compilierungsdatum im Startbildschirm des RF1000
++ Zusätzlicher Menüpunkt Parkposition
++ Automatische Pause bei Filamentfehler
++ Kein Extrudervorschub bei Continue, wenn während der Pause manuell der Vorschub betätigt wurde
++ Absolute Pausenposition
+
+weitere folgen
+ 
