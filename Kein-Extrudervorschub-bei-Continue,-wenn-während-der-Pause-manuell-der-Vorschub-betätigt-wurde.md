@@ -1,0 +1,5 @@
+# Zweck:
+Normalerweise zieht der Extruder das Filament während der Pause zurück und macht dann nach dem Continue an der letzten Position wieder einen Vorschub. Im Regelfall ist das OK, jedoch wenn man z.B. die Düse gereinigt, das Filament gewechselt, usw. hat, ist die Düse bereits wieder voll gefüllt und es wird deshalb überflüssiges Material auf das Objekt extruiert. Mit diesem Commit wird das Verhalten soweit geändert, dass wenn während der Pause die Filamentvorschubtaste am Gerät gedrückt wird, es keinen weiteren Vorschub und damit auch keinen dicken Filamenttropfen am Objekt beim Continue gibt.
+
+# Betreffende Commits im Branch WKD:
+- [Verhaltensaenderung bei Pause : Wenn während einer aktivierten Pause manuell über die Tastatur Filament gefördert wird erfolgt keine weitere Förderung bzw. Rücknahme des Retracts](https://github.com/wolfkarst/Repetier-Firmware/commit/c647c31cf9149ebfbe2922115cd22144b69e8dfe)
