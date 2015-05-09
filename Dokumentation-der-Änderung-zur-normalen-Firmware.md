@@ -11,7 +11,7 @@ Das gesamte Projekt ist ein Fork der normalen RF1000-Firmware basierend auf der 
 
 ## Folgende Features wurden aktiviert / geändert / hinzugefügt :
 
-+ Anzeige des Compilierungsdatum im Startbildschirm des RF1000
++ [Anzeige des Compilierungsdatum im Startbildschirm des RF1000](https://github.com/wolfkarst/Repetier-Firmware/wiki/Anzeige-des-Compilierungsdatum-im-Startbildschirm-des-RF1000)
 + Zusätzlicher Menüpunkt Parkposition
 + Automatische Pause bei Filamentfehler
 + Kein Extrudervorschub bei Continue, wenn während der Pause manuell der Vorschub betätigt wurde
