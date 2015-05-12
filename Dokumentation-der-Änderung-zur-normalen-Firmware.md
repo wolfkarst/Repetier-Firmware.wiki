@@ -16,6 +16,7 @@ Das gesamte Projekt ist ein Fork der normalen RF1000-Firmware basierend auf der 
 + [Automatische Pause bei Filamentfehler](https://github.com/wolfkarst/Repetier-Firmware/wiki/Automatische-Pause-bei-Filamentfehler)
 + [Kein Extrudervorschub bei Continue, wenn während der Pause manuell der Vorschub betätigt wurde](https://github.com/wolfkarst/Repetier-Firmware/wiki/Kein-Extrudervorschub-bei-Continue,-wenn-w%C3%A4hrend-der-Pause-manuell-der-Vorschub-bet%C3%A4tigt-wurde)
 + [Absolute Pausenposition](https://github.com/wolfkarst/Repetier-Firmware/wiki/Absolute-Pausenposition)
++ [Änderung Reihefolge bei Pause](https://github.com/wolfkarst/Repetier-Firmware/wiki/%C3%84nderung-Reihenfolge-bei-Pause)
 
 weitere folgen
  
